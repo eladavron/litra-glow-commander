@@ -13,10 +13,29 @@ export function sendLightsToUI(ev: SendToPluginEvent<JsonValue, ActionSettings>)
     }
 }
 
-function getLights(): Device[] {
-    const devices = findDevices();
-    streamDeck.logger.debug("Found devices:", devices);
-    return devices;
+let openDevices: Device[] = [];
+
+/**
+ * Finds all connected Litra devices.
+ *
+ * `findDevices()` opens a new HID handle for every device each time it's called and never closes it.
+ * On macOS, HID handles are opened exclusively, so a second call while a previous handle is still open
+ * throws "cannot open device with path ..." and crashes the plugin (see issue #1).
+ * To avoid this, handles from the previous call are closed before looking for devices again, which means
+ * the returned devices are only valid until the next call - don't hold on to them (e.g. in timers).
+ */
+export function getLights(): Device[] {
+    for (const device of openDevices) {
+        try {
+            (device.hid as { close?: () => void }).close?.(); // `close` exists on the underlying node-hid handle but isn't in litra's typings
+        } catch (error) {
+            streamDeck.logger.debug("Failed to close device", device.serialNumber, error);
+        }
+    }
+    openDevices = [];
+    openDevices = findDevices();
+    streamDeck.logger.debug("Found devices:", openDevices);
+    return openDevices;
 }
 
 function devicesToItems(devices: Device[]): DataSourceResultItem[] {
@@ -36,19 +55,16 @@ export function flashLight(selectedLights: string, times: number = 1) {
     const device = getLightBySerialNumber(selectedLights);
     if (device) {
         const originalState = isOn(device);
-        if (originalState) {  //Originally On
-            turnOff(device);
-            setTimeout(() => turnOn(device), 700);
-            if (times > 1) {
-                setTimeout(() => flashLight(selectedLights, times - 1), 1400); //Takes longer to turn on than off
-            }
-        }
-        else {
-            turnOn(device);
-            setTimeout(() => turnOff(device), 700);
-            if (times > 1) {
-                setTimeout(() => flashLight(selectedLights, times - 1), 1400);
-            }
+        // Look the light up again when restoring its state, as the handle may have been closed in the meantime.
+        const restore = () => {
+            const current = getLightBySerialNumber(selectedLights);
+            if (!current) return;
+            if (originalState) turnOn(current); else turnOff(current);
+        };
+        if (originalState) turnOff(device); else turnOn(device);
+        setTimeout(restore, 700);
+        if (times > 1) {
+            setTimeout(() => flashLight(selectedLights, times - 1), 1400); //Takes longer to turn on than off
         }
     }
 }
