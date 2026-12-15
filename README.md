@@ -1,6 +1,6 @@
 # Litra Glow Commander
 
-<a href="https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad"><img align="right" src="https://docs.elgato.com/ctfassets/4k4j7vcWz5dgUyMPc8aZG-0b4210d621cf1f69b22002c0d2cf88fc.svg"></a>
+<a href="https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad"><img align="right" alt="Get it on Marketplace" src="https://makers.sentinelite.com/badges/v1/f74ed15b-fe0e-494b-b9c8-01e21bdff6ad.svg?metric=downloads&logo=1&marketplace=0&label=Get+it+on+Marketplace&wording=%7Bvalue%7D+Downloads&style=capsule&paddingX=10&paddingY=6"></a>
 
 A StreamDeck plugin to control your Logitech Litra Glow light.  
 Now in the [StreamDeck Marketplace](https://marketplace.elgato.com/product/litra-glow-commander-f74ed15b-fe0e-494b-b9c8-01e21bdff6ad).
