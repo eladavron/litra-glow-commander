@@ -28,9 +28,17 @@ See more in the [changelog](CHANGELOG.md).
 - [timrogers/litra](https://github.com/timrogers/litra) — JavaScript control library for Litra lights
 - [8ternity/litra-glow](https://github.com/8ternity/litra-glow/) - Base SVG assets
 
+## Contributors
+
+- [Mark Segal](https://github.com/markcsegal) — macOS device access fix
+
 ## Special Thanks
 
 - [Richard Herman](https://github.com/GeekyEggo) from the [Elgato Marketplace Makers Discord](https://discord.gg/GehBUcu627)
+
+## AI Disclosure
+
+Most of this plugin was created before AI-assisted coding became widespread. Some later patches and assets were created with the help of generative AI.
 
 ## License
 
