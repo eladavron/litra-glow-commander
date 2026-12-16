@@ -1,4 +1,4 @@
-import { findDevices } from "litra";
+import { getLights } from "./global";
 
 export type ActionSettings = {
     selectedLights: string[];
@@ -21,7 +21,7 @@ const DEFAULT_SHOW_ON_ICON = true;
 function readSelectedLights(settings: unknown): string[] {
     const candidate = (settings as { selectedLights?: unknown } | undefined)?.selectedLights;
     if (!Array.isArray(candidate)) {  // If lights were never initialized, default to all lights.
-        return findDevices()
+        return getLights()
             .map(device => device.serialNumber)
             .filter((serialNumber): serialNumber is string => typeof serialNumber === "string" && serialNumber.length > 0);
     }
