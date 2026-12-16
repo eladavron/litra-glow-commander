@@ -1,6 +1,18 @@
 
 # Changelog
 
+## v1.0.0.4
+
+### Changed
+
+- Updated the toggle and plugin icons.
+- Requires Stream Deck 7.1 or later and macOS 13.5 or later.
+
+### Fixed
+
+- Closed previous HID handles before rediscovering lights to prevent device access errors on macOS (#1) by @markcsegal.
+- Updated dependencies to address security vulnerabilities.
+
 ## v1.0.0.3
 
 ### Added
