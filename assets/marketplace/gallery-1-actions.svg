@@ -5,7 +5,7 @@
   <rect width="1920" height="960" fill="url(#background)"/>
   <text x="960" y="127" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="600">Lighting controls at your fingertips</text>
   <text x="960" y="186" text-anchor="middle" fill="#c6d5f3" font-family="Segoe UI, Arial, sans-serif" font-size="30">Toggle, brightness, temperature and more</text>
-  <rect x="290" y="247" width="1340" height="600" rx="22" fill="#242427" stroke="#585b66" stroke-width="3"/>
+  <rect x="290" y="247" width="1340" height="650" rx="22" fill="#242427" stroke="#585b66" stroke-width="3"/>
   <text x="348" y="310" fill="#f0f0f2" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="600">Litra Glow controls</text>
   <g fill="#050506" stroke="#55565b" stroke-width="6">
     <rect x="365" y="354" width="180" height="180" rx="28"/><rect x="617" y="354" width="180" height="180" rx="28"/><rect x="869" y="354" width="180" height="180" rx="28"/><rect x="1121" y="354" width="180" height="180" rx="28"/><rect x="1373" y="354" width="180" height="180" rx="28"/>

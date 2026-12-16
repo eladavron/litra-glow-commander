@@ -13,7 +13,7 @@
   <text x="960" y="143" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="600">Litra Glow Commander</text>
   <text x="960" y="207" text-anchor="middle" fill="#c6d5f3" font-family="Segoe UI, Arial, sans-serif" font-size="30">Control your lighting from Stream Deck</text>
   <image x="110" y="240" width="505" height="635" xlink:href="source/light-illustration.svg"/>
-  <rect x="650" y="270" width="1110" height="545" rx="22" fill="#1e2026" stroke="url(#accent)" stroke-width="8"/>
+  <rect x="650" y="270" width="1110" height="600" rx="22" fill="#1e2026" stroke="url(#accent)" stroke-width="8"/>
   <text x="710" y="344" fill="#f3f4f7" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Stream Deck</text>
   <text x="710" y="384" fill="#aaadb8" font-family="Segoe UI, Arial, sans-serif" font-size="22">Litra Glow controls</text>
   <g fill="#07080a" stroke="#52545d" stroke-width="6">

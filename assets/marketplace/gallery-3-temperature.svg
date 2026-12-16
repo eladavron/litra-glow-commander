@@ -2,30 +2,11 @@
   <defs>
     <linearGradient id="background" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11121e"/><stop offset="1" stop-color="#2b477b"/></linearGradient>
     <linearGradient id="accent"><stop stop-color="#9d69f7"/><stop offset="1" stop-color="#62cfe7"/></linearGradient>
+    <clipPath id="panel"><rect x="270" y="270" width="1380" height="614" rx="16"/></clipPath>
   </defs>
   <rect width="1920" height="960" fill="url(#background)"/>
   <text x="960" y="126" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="600">Fine-tune color temperature</text>
   <text x="960" y="186" text-anchor="middle" fill="#c6d5f3" font-family="Segoe UI, Arial, sans-serif" font-size="30">Set the increment that works for your setup</text>
-  <rect x="220" y="255" width="1480" height="585" rx="22" fill="#242427" stroke="url(#accent)" stroke-width="5"/>
-  <text x="280" y="330" fill="#f3f3f5" font-family="Segoe UI, Arial, sans-serif" font-size="32" font-weight="600">Litra Glow Commander: <tspan font-weight="400">Temperature Down</tspan></text>
-  <path d="M280 365H1640" stroke="#48494e" stroke-width="2"/>
-  <rect x="300" y="412" width="205" height="205" rx="32" fill="#050506" stroke="#55565b" stroke-width="7"/>
-  <image x="300" y="412" width="205" height="205" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_cool.svg"/>
-  <text x="402" y="602" text-anchor="middle" fill="#fff" font-family="Arial, sans-serif" font-size="32" font-weight="bold">-25%</text>
-  <g font-family="Segoe UI, Arial, sans-serif" font-size="29">
-    <text x="682" y="458" text-anchor="end" fill="#b9bbc4">Increments:</text>
-    <text x="726" y="458" fill="#e1e2e8">5%</text>
-    <rect x="800" y="440" width="505" height="8" rx="4" fill="#666970"/>
-    <circle cx="906" cy="444" r="15" fill="#f1f1f2"/>
-    <text x="1324" y="458" fill="#e1e2e8">100%</text>
-    <rect x="725" y="491" width="32" height="32" rx="5" fill="#8176f5"/>
-    <path d="M732 507l7 7 12-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="773" y="518" fill="#e1e2e8">Show Increments on Icon</text>
-    <text x="682" y="588" text-anchor="end" fill="#b9bbc4">Select Lights:</text>
-    <rect x="725" y="563" width="32" height="32" rx="5" fill="#8176f5"/><path d="M732 579l7 7 12-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="773" y="590" fill="#e1e2e8">Logitech Litra Glow (example 1)</text>
-    <rect x="725" y="630" width="32" height="32" rx="5" fill="#8176f5"/><path d="M732 646l7 7 12-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="773" y="657" fill="#e1e2e8">Logitech Litra Glow (example 2)</text>
-  </g>
-  <text x="1638" y="789" text-anchor="end" fill="#a5a9b5" font-family="Segoe UI, Arial, sans-serif" font-size="21">Illustrative settings</text>
+  <rect x="268" y="268" width="1384" height="618" rx="18" fill="#242427" stroke="url(#accent)" stroke-width="5"/>
+  <image x="270" y="270" width="1380" height="614" clip-path="url(#panel)" xlink:href="source/temperature-increment.png"/>
 </svg>

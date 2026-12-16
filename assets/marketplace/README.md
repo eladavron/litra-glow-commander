@@ -1,9 +1,9 @@
 # Marketplace images
 
-The thumbnail and three gallery images are 1920 x 960 PNGs. Their editable
-SVG sources refer to the plugin's action icons and the original light
-illustration in `source/`. The settings panels are illustrations, not
-screenshots; their device names are examples.
+The thumbnail and five gallery images are 1920 x 960 PNGs. Their editable
+SVG sources refer to the plugin's action icons, the original light
+illustration, and cropped Stream Deck settings screenshots in `source/`.
+The screenshots have their device serial numbers removed.
 
 To re-export an image with Inkscape, run from the repository root:
 
