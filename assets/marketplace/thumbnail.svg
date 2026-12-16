@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="960" viewBox="0 0 1920 960">
+  <defs>
+    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#11121e"/>
+      <stop offset=".55" stop-color="#1b2445"/>
+      <stop offset="1" stop-color="#304d86"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#93b9ff" stop-opacity=".42"/><stop offset="1" stop-color="#93b9ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="accent"><stop stop-color="#9d69f7"/><stop offset="1" stop-color="#62cfe7"/></linearGradient>
+  </defs>
+  <rect width="1920" height="960" fill="url(#background)"/>
+  <ellipse cx="1360" cy="210" rx="780" ry="450" fill="url(#glow)"/>
+  <text x="960" y="143" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="600">Litra Glow Commander</text>
+  <text x="960" y="207" text-anchor="middle" fill="#c6d5f3" font-family="Segoe UI, Arial, sans-serif" font-size="30">Control your lighting from Stream Deck</text>
+  <image x="110" y="240" width="505" height="635" xlink:href="source/light-illustration.svg"/>
+  <rect x="650" y="270" width="1110" height="545" rx="22" fill="#1e2026" stroke="url(#accent)" stroke-width="8"/>
+  <text x="710" y="344" fill="#f3f4f7" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">Stream Deck</text>
+  <text x="710" y="384" fill="#aaadb8" font-family="Segoe UI, Arial, sans-serif" font-size="22">Litra Glow controls</text>
+  <g fill="#07080a" stroke="#52545d" stroke-width="6">
+    <rect x="725" y="435" width="158" height="158" rx="28"/><rect x="919" y="435" width="158" height="158" rx="28"/><rect x="1113" y="435" width="158" height="158" rx="28"/><rect x="1307" y="435" width="158" height="158" rx="28"/><rect x="1501" y="435" width="158" height="158" rx="28"/>
+    <rect x="725" y="625" width="158" height="158" rx="28"/><rect x="919" y="625" width="158" height="158" rx="28"/><rect x="1113" y="625" width="158" height="158" rx="28"/><rect x="1307" y="625" width="158" height="158" rx="28"/><rect x="1501" y="625" width="158" height="158" rx="28"/>
+  </g>
+  <image x="725" y="435" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_on.svg"/>
+  <image x="919" y="435" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_minus.svg"/>
+  <image x="1113" y="435" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_plus.svg"/>
+  <image x="1307" y="435" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_cool.svg"/>
+  <image x="1501" y="435" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_warm.svg"/>
+  <image x="725" y="625" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_brightness.svg"/>
+  <image x="919" y="625" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_temperature.svg"/>
+  <image x="1113" y="625" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/light-on.svg"/>
+  <image x="1307" y="625" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/light-off.svg"/>
+  <image x="1501" y="625" width="158" height="158" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_off.svg"/>
+</svg>

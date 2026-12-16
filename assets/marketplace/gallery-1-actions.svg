@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="960" viewBox="0 0 1920 960">
+  <defs>
+    <linearGradient id="background" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11121e"/><stop offset="1" stop-color="#2b477b"/></linearGradient>
+  </defs>
+  <rect width="1920" height="960" fill="url(#background)"/>
+  <text x="960" y="127" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="600">Lighting controls at your fingertips</text>
+  <text x="960" y="186" text-anchor="middle" fill="#c6d5f3" font-family="Segoe UI, Arial, sans-serif" font-size="30">Toggle, brightness, temperature and more</text>
+  <rect x="290" y="247" width="1340" height="600" rx="22" fill="#242427" stroke="#585b66" stroke-width="3"/>
+  <text x="348" y="310" fill="#f0f0f2" font-family="Segoe UI, Arial, sans-serif" font-size="29" font-weight="600">Litra Glow controls</text>
+  <g fill="#050506" stroke="#55565b" stroke-width="6">
+    <rect x="365" y="354" width="180" height="180" rx="28"/><rect x="617" y="354" width="180" height="180" rx="28"/><rect x="869" y="354" width="180" height="180" rx="28"/><rect x="1121" y="354" width="180" height="180" rx="28"/><rect x="1373" y="354" width="180" height="180" rx="28"/>
+    <rect x="365" y="602" width="180" height="180" rx="28"/><rect x="617" y="602" width="180" height="180" rx="28"/><rect x="869" y="602" width="180" height="180" rx="28"/><rect x="1121" y="602" width="180" height="180" rx="28"/><rect x="1373" y="602" width="180" height="180" rx="28"/>
+  </g>
+  <image x="365" y="354" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_on.svg"/>
+  <image x="617" y="354" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_minus.svg"/>
+  <image x="869" y="354" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_plus.svg"/>
+  <image x="1121" y="354" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_cool.svg"/>
+  <image x="1373" y="354" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_warm.svg"/>
+  <image x="365" y="602" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_off.svg"/>
+  <image x="617" y="602" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_brightness.svg"/>
+  <image x="869" y="602" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/litra_glow_temperature.svg"/>
+  <image x="1121" y="602" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/light-on.svg"/>
+  <image x="1373" y="602" width="180" height="180" xlink:href="../../com.eladavron.litra-glow-commander.sdPlugin/imgs/actions/light-off.svg"/>
+  <g text-anchor="middle" fill="#e7eaf3" font-family="Segoe UI, Arial, sans-serif" font-size="25">
+    <text x="455" y="570">Toggle on</text><text x="707" y="570">Brightness down</text><text x="959" y="570">Brightness up</text><text x="1211" y="570">Temperature down</text><text x="1463" y="570">Temperature up</text>
+    <text x="455" y="818">Toggle off</text><text x="707" y="818">Set brightness</text><text x="959" y="818">Set temperature</text><text x="1211" y="818">Light on</text><text x="1463" y="818">Light off</text>
+  </g>
+</svg>
