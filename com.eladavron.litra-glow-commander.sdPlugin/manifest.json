@@ -161,12 +161,12 @@
 		}
 	],
 	"Software": {
-		"MinimumVersion": "6.9"
+		"MinimumVersion": "7.1"
 	},
 	"OS": [
 		{
 			"Platform": "mac",
-			"MinimumVersion": "12"
+			"MinimumVersion": "13.5"
 		},
 		{
 			"Platform": "windows",
@@ -174,7 +174,7 @@
 		}
 	],
 	"Nodejs": {
-		"Version": "20",
+		"Version": "24",
 		"Debug": "enabled"
 	}
 }

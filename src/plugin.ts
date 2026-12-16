@@ -9,6 +9,7 @@ import { SetBrightness } from "./actions/set_brightness";
 import { LightOffAction } from "./actions/light-off";
 import { LightOnAction } from "./actions/light-on";
 
+streamDeck.settings.useLegacySettingsBehavior = true;
 streamDeck.actions.registerAction(new ToggleAction());
 streamDeck.actions.registerAction(new LightOffAction());
 streamDeck.actions.registerAction(new LightOnAction());

@@ -16,7 +16,9 @@ export class BrightnessUpAction extends SingletonAction<IncrementActionSettings>
         }
 
         this.currentSettings = settings;
-        ev.action.setTitle(settings.showOnIcon ? `+${settings.increments}%` : "");
+        if (ev.action.isKey()) {
+            ev.action.setTitle(settings.showOnIcon ? `+${settings.increments}%` : "");
+        }
     }
 
     override async onKeyDown(ev: KeyDownEvent<IncrementActionSettings>): Promise<void> {
@@ -54,7 +56,9 @@ export class BrightnessUpAction extends SingletonAction<IncrementActionSettings>
         if (diff) {
             flashLight(diff, 2);
         }
-        ev.action.setTitle(settings.showOnIcon ? `+${settings.increments}%` : "");
+        if (ev.action.isKey()) {
+            ev.action.setTitle(settings.showOnIcon ? `+${settings.increments}%` : "");
+        }
         this.currentSettings = settings;
     }
 }

@@ -16,7 +16,9 @@ export class SetBrightness extends SingletonAction<ValueActionSettings> {
         }
 
         this.currentSettings = settings;
-        ev.action.setTitle(settings.showOnIcon ? `${settings.value}%` : "");
+        if (ev.action.isKey()) {
+            ev.action.setTitle(settings.showOnIcon ? `${settings.value}%` : "");
+        }
     }
 
     override async onKeyDown(ev: KeyDownEvent<ValueActionSettings>): Promise<void> {
@@ -52,7 +54,9 @@ export class SetBrightness extends SingletonAction<ValueActionSettings> {
         if (diff) {
             flashLight(diff, 2);
         }
-        ev.action.setTitle(settings.showOnIcon ? `${settings.value}%` : "");
+        if (ev.action.isKey()) {
+            ev.action.setTitle(settings.showOnIcon ? `${settings.value}%` : "");
+        }
         this.currentSettings = settings;
     }
 }

@@ -18,6 +18,11 @@ Many thanks to [timrogers](https://github.com/timrogers) for their work and supp
 
 See more in the [changelog](CHANGELOG.md).
 
+## Requirements
+
+- Stream Deck 7.1 or later
+- Windows 10 or later, or macOS 13.5 or later
+
 ## Credits
 
 - [timrogers/litra](https://github.com/timrogers/litra) — JavaScript control library for Litra lights

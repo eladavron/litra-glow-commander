@@ -11,7 +11,6 @@ const sdPlugin = "com.eladavron.litra-glow-commander.sdPlugin";
 const runtimePackageJson = {
   main: "plugin.js",
   dependencies: {
-    "@elgato/streamdeck": "^2.0.0",
     litra: "^4.5.1"
   }
 };
